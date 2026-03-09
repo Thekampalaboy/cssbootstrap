@@ -1,0 +1,85 @@
+
+:root {
+    --gold: #e67e22; 
+    --black: #000000;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', sans-serif;
+    line-height: 1.6;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                url('https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 85vh;
+}
+
+/* Gold Accents */
+.btn-gold {
+    background-color: var(--gold);
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    padding: 12px 30px;
+}
+
+.btn-gold:hover {
+    background-color: #d35400;
+    color: #fff;
+}
+
+.text-gold {
+    color: var(--gold);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--gold);
+    margin: 10px auto;
+}
+
+/* Menu Card Customization */
+.menu-card {
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.menu-card:hover {
+    transform: scale(1.03);
+}
+
+.menu-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Contact Inputs */
+.custom-input {
+    background-color: #222;
+    border: 1px solid #444;
+    color: #fff;
+}
+
+.custom-input:focus {
+    background-color: #2a2a2a;
+    border-color: var(--gold);
+    color: #fff;
+    box-shadow: none;
+}
+
+.bg-black {
+    background-color: var(--black);
+} 
